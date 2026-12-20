@@ -1,6 +1,10 @@
-<!-- Animated Dark Header -->
+<!-- Adaptive Dark/Light Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f2937&height=210&section=header&text=Hey,%20I'm%20Dev&fontSize=52&fontColor=e6edf3&fontAlignY=38&desc=Indie%20Game%20Developer%20%E2%80%A2%20CSE%20Undergrad%20%E2%80%A2%20Linux%20Ricer&descSize=16&descAlignY=60&descColor=8b949e&animation=fadeIn" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+    <img alt="Profile Banner" src="./assets/banner-dark.svg" width="100%" />
+  </picture>
 </div>
 
 <!-- Typing Subtitle -->
@@ -112,7 +116,11 @@
 
 <br/>
 
-<!-- Animated Dark Footer -->
+<!-- Adaptive Dark/Light Footer -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2937,50:161b22,100:0d1117&height=100&section=footer" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1f2937,50:161b22,100:0d1117&height=100&section=footer" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:d0d7de,50:eaeef2,100:ffffff&height=100&section=footer" />
+    <img alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2937,50:161b22,100:0d1117&height=100&section=footer" width="100%" />
+  </picture>
 </div>
