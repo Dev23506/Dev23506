@@ -25,10 +25,10 @@
   <a href="https://anotherpagestudio.in">
     <img src="https://img.shields.io/badge/Studio-anotherpagestudio.in-161b22?style=for-the-badge&logo=vercel&logoColor=7aa2f7" alt="Website" />
   </a>
-  <a href="https://itch.io">
+  <a href="https://intelligentgene.itch.io/">
     <img src="https://img.shields.io/badge/Games-itch.io-161b22?style=for-the-badge&logo=itch.io&logoColor=fa5c5c" alt="itch.io" />
   </a>
-  <a href="https://play.google.com/store">
+  <a href="https://play.google.com/store/apps/dev?id=8840910760635017306">
     <img src="https://img.shields.io/badge/Apps-Google%20Play-161b22?style=for-the-badge&logo=google-play&logoColor=34d399" alt="Google Play" />
   </a>
   <a href="https://github.com/Dev23506?tab=followers">
